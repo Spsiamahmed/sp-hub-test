@@ -1,0 +1,17 @@
+{
+  "name": "SP Siam Ahmed — All Websites",
+  "short_name": "SP Hub",
+  "description": "All 66 websites by SP Siam Ahmed in one hub.",
+  "start_url": "https://spsiamahmed.github.io/main/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0f4c81",
+  "lang": "bn",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

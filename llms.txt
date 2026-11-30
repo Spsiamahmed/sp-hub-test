@@ -1,0 +1,81 @@
+# SP Siam Ahmed — All Websites Hub
+
+SP Siam Ahmed is a Full Stack Web Developer and CEO of Nlith Agency, an HSC student at Katiadi Government College.
+This hub at https://spsiamahmed.github.io/main/ lists all 66 of his websites in five groups, with search and category filters.
+Only the 30 SP Siam Ahmed Projects were verified live on 2026-11-30. The other 36 links come from the owner's records and carry no verification badge.
+
+## All 66 websites
+
+- SP Periodic Table (SP Siam Ahmed Projects): https://spiamahmed69.github.io/sp-periodic-table/
+- SP Flashcards (SP Siam Ahmed Projects): https://spiamahmed69.github.io/sp-flashcards/
+- SP Physics Lab (SP Siam Ahmed Projects): https://spiamahmed69.github.io/sp-physics-lab/
+- SP MindMap (SP Siam Ahmed Projects): https://spiamahmed69.github.io/sp-mindmap/
+- SP Seat Planner (SP Siam Ahmed Projects): https://spiamahmed69.github.io/sp-seat-planner/
+- SP Vocabulary Builder (SP Siam Ahmed Projects): https://spiamahmed69.github.io/sp-vocabulary-builder/
+- SP Lab Report (SP Siam Ahmed Projects): https://spiamahmed69.github.io/sp-lab-report/
+- SP Citation Maker (SP Siam Ahmed Projects): https://spiamahmed69.github.io/sp-citation-maker/
+- SP QR Studio (SP Siam Ahmed Projects): https://spiamahmed69.github.io/sp-qr-studio/
+- SP Image Compressor (SP Siam Ahmed Projects): https://spiamahmed69.github.io/sp-image-compressor/
+- SP Password Studio (SP Siam Ahmed Projects): https://spiamahmed69.github.io/sp-password-studio/
+- SP Text Studio (SP Siam Ahmed Projects): https://spiamahmed69.github.io/sp-text-studio/
+- SP Color Studio (SP Siam Ahmed Projects): https://spiamahmed69.github.io/sp-color-studio/
+- SP Photo Collage (SP Siam Ahmed Projects): https://spiamahmed69.github.io/sp-photo-collage/
+- SP Business Card (SP Siam Ahmed Projects): https://spiamahmed69.github.io/sp-business-card/
+- SP Screenshot Studio (SP Siam Ahmed Projects): https://spiamahmed69.github.io/sp-screenshot-studio/
+- SP Audio Studio (SP Siam Ahmed Projects): https://spiamahmed69.github.io/sp-audio-studio/
+- SP Barcode Generator (SP Siam Ahmed Projects): https://spiamahmed69.github.io/sp-barcode-generator/
+- SP Invoice Maker (SP Siam Ahmed Projects): https://spiamahmed69.github.io/sp-invoice-maker/
+- SP Stock Manager (SP Siam Ahmed Projects): https://spiamahmed69.github.io/sp-stock-manager/
+- SP Expense Manager (SP Siam Ahmed Projects): https://spiamahmed69.github.io/sp-expense-manager/
+- SP Project Board (SP Siam Ahmed Projects): https://spiamahmed69.github.io/sp-project-board/
+- SP Quotation Maker (SP Siam Ahmed Projects): https://spiamahmed69.github.io/sp-quotation-maker/
+- SP Employee Desk (SP Siam Ahmed Projects): https://spiamahmed69.github.io/sp-employee-desk/
+- SP JSON Studio (SP Siam Ahmed Projects): https://spiamahmed69.github.io/sp-json-studio/
+- SP Regex Tester (SP Siam Ahmed Projects): https://spiamahmed69.github.io/sp-regex-tester/
+- SP Code Playground (SP Siam Ahmed Projects): https://spiamahmed69.github.io/sp-code-playground/
+- SP Responsive Preview (SP Siam Ahmed Projects): https://spiamahmed69.github.io/sp-responsive-preview/
+- SP Website Mockup (SP Siam Ahmed Projects): https://spiamahmed69.github.io/sp-website-mockup/
+- SP SVG Studio (SP Siam Ahmed Projects): https://spiamahmed69.github.io/sp-svg-studio/
+- SP Siam Ahmed Projects (SP Siam Ahmed Projects): https://spiamahmed69.github.io/sp-siam-ahmed-projects/
+- SP NEWS (Main Websites): https://sp-news-opal.vercel.app
+- Katiadi Government College (Main Websites): https://katiadi-government-college.vercel.app
+- SP Exam (Main Websites): https://sp-exam-sage.vercel.app
+- SP Calculator (Main Websites): https://sp-calculator-ten.vercel.app
+- SP Marketplace (Main Websites): https://sp-marketplace-ochre.vercel.app
+- SP Books (Main Websites): https://sp-books.vercel.app
+- SP Academy (Main Websites): https://sp-academy-rouge.vercel.app
+- বাংলা এডুকেশন (Main Websites): https://bangla-education.vercel.app
+- SP MEDIA (Main Websites): https://sp-media-chi.vercel.app
+- শীতলক্ষ্যা টিভি (Main Websites): https://shitalakhya-tv.vercel.app
+- SP TopUp (Shops & TopUp): https://sp-topup.vercel.app
+- RRR TopUp (Shops & TopUp): https://rrr-topup.vercel.app
+- UPM TopUp (Shops & TopUp): https://upmtopup.vercel.app
+- Real TopUp (Shops & TopUp): https://real-topup-five.vercel.app
+- MMMTopup (Shops & TopUp): https://mmdemo-1.netlify.app
+- SP TopUp SEO (Shops & TopUp): https://sp-topup-bd.netlify.app
+- SP Lichu (Shops & TopUp): https://sp-lichu.netlify.app
+- SP Wear Shop (Shops & TopUp): https://sp-wear-shop.vercel.app
+- SP Hoodie (Shops & TopUp): https://sp-hoodie-shop.netlify.app
+- SP Mega Shop (Shops & TopUp): https://sp-mega-shop.netlify.app
+- SP Food (Shops & TopUp): https://sp-food-shop.netlify.app
+- SP Bazar (Shops & TopUp): https://sp-bazar.netlify.app
+- আমার বাজার (Shops & TopUp): https://spproject.great-site.net/amar-bazar/
+- SP Weather (Tools & More): https://sp-weather-live.vercel.app
+- SP Calendar (Tools & More): https://sp-calendar.netlify.app
+- SP Intelligence (Tools & More): https://sp-intelligence-five.vercel.app
+- SP Finance (Tools & More): https://sp-finance-bd.netlify.app
+- SP Notes (Tools & More): https://sp-notes-bd.netlify.app
+- SP Jobs (Tools & More): https://sp-jobs-bd.netlify.app
+- SP Tools (Tools & More): https://sp-tools-bd.netlify.app
+- SIAM.DEV (Portfolio & Agency): https://spiamahmed69.github.io/siam.dev/
+- SP Siam Ahmed (Portfolio & Agency): https://sp-siam-ahmed.netlify.app
+- MD SIAM Official (Portfolio & Agency): https://md-siam-official.netlify.app
+- Nlith (Portfolio & Agency): https://nlith.netlify.app
+- Nlith Agency (Portfolio & Agency): https://nlith-agency.netlify.app
+
+## Pages
+- Home: https://spsiamahmed.github.io/main/
+- Features: https://spsiamahmed.github.io/main/features.html
+- How to use: https://spsiamahmed.github.io/main/how-to.html
+- FAQ: https://spsiamahmed.github.io/main/faq.html
+- Developer: https://spsiamahmed.github.io/main/developer.html
